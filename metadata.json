@@ -1,0 +1,6 @@
+{
+  "name": "Vane — Arrow Flow Puzzle",
+  "description": "A serene tactile arrow-escape puzzle game with handcrafted geometric patterns, scaling difficulty, procedural ambient soundscapes, and haptic feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
